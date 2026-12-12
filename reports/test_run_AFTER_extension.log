@@ -1,0 +1,53 @@
+127.0.0.1 - - [28/Nov/2026 10:23:38] "POST /api/tickets HTTP/1.1" 400 -
+.127.0.0.1 - - [28/Nov/2026 10:23:39] "POST /api/tickets HTTP/1.1" 201 -
+.127.0.0.1 - - [28/Nov/2026 10:23:39] "POST /api/tickets HTTP/1.1" 201 -
+127.0.0.1 - - [28/Nov/2026 10:23:39] "DELETE /api/tickets/1 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 10:23:39] "GET /api/tickets/1 HTTP/1.1" 404 -
+127.0.0.1 - - [28/Nov/2026 10:23:39] "PATCH /api/tickets/1 HTTP/1.1" 404 -
+127.0.0.1 - - [28/Nov/2026 10:23:39] "PATCH /api/tickets/1/status HTTP/1.1" 404 -
+127.0.0.1 - - [28/Nov/2026 10:23:39] "DELETE /api/tickets/1 HTTP/1.1" 404 -
+127.0.0.1 - - [28/Nov/2026 10:23:39] "GET /api/tickets/1/history HTTP/1.1" 404 -
+127.0.0.1 - - [28/Nov/2026 10:23:39] "GET /api/nothing HTTP/1.1" 404 -
+.127.0.0.1 - - [28/Nov/2026 10:23:40] "POST /api/tickets HTTP/1.1" 201 -
+127.0.0.1 - - [28/Nov/2026 10:23:40] "POST /api/tickets HTTP/1.1" 201 -
+127.0.0.1 - - [28/Nov/2026 10:23:40] "GET /api/tickets?priority=high HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 10:23:40] "GET /api/tickets?query=%D0%9F%D0%A0%D0%98%D0%9D HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 10:23:40] "GET /api/tickets?query=%D0%BA%D0%B0%D0%B1%D0%B8%D0%BD%D0%B5%D1%82 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 10:23:40] "GET /api/tickets?status=new&priority=high&query=%D0%BF%D1%80%D0%B8%D0%BD%D1%82%D0%B5%D1%80 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 10:23:40] "GET /api/tickets?priority=zzz HTTP/1.1" 400 -
+.127.0.0.1 - - [28/Nov/2026 10:23:40] "GET /api/health HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 10:23:40] "GET /api/meta HTTP/1.1" 200 -
+.127.0.0.1 - - [28/Nov/2026 10:23:41] "POST /api/tickets HTTP/1.1" 201 -
+127.0.0.1 - - [28/Nov/2026 10:23:41] "PATCH /api/tickets/1/status HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 10:23:41] "PATCH /api/tickets/1/status HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 10:23:41] "GET /api/tickets/1/history HTTP/1.1" 200 -
+.127.0.0.1 - - [28/Nov/2026 10:23:41] "POST /api/tickets HTTP/1.1" 400 -
+127.0.0.1 - - [28/Nov/2026 10:23:41] "POST /api/tickets HTTP/1.1" 400 -
+127.0.0.1 - - [28/Nov/2026 10:23:41] "POST /api/tickets HTTP/1.1" 400 -
+.127.0.0.1 - - [28/Nov/2026 10:23:42] "POST /api/tickets HTTP/1.1" 201 -
+127.0.0.1 - - [28/Nov/2026 10:23:42] "PATCH /api/tickets/1 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 10:23:42] "GET /api/tickets/1 HTTP/1.1" 200 -
+.127.0.0.1 - - [28/Nov/2026 10:23:42] "POST /api/tickets HTTP/1.1" 201 -
+127.0.0.1 - - [28/Nov/2026 10:23:42] "PATCH /api/tickets/1 HTTP/1.1" 400 -
+.127.0.0.1 - - [28/Nov/2026 10:23:43] "POST /api/tickets HTTP/1.1" 201 -
+127.0.0.1 - - [28/Nov/2026 10:23:43] "GET /api/tickets/1 HTTP/1.1" 200 -
+.127.0.0.1 - - [28/Nov/2026 10:23:44] "POST /api/tickets HTTP/1.1" 201 -
+127.0.0.1 - - [28/Nov/2026 10:23:44] "PATCH /api/tickets/1/status HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 10:23:44] "PATCH /api/tickets/1/status HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 10:23:44] "GET /api/report HTTP/1.1" 200 -
+.127.0.0.1 - - [28/Nov/2026 10:23:44] "POST /api/tickets HTTP/1.1" 201 -
+127.0.0.1 - - [28/Nov/2026 10:23:44] "PATCH /api/tickets/1/status HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 10:23:44] "PATCH /api/tickets/1/status HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 10:23:44] "PATCH /api/tickets/1/status HTTP/1.1" 400 -
+127.0.0.1 - - [28/Nov/2026 10:23:44] "GET /api/tickets/1 HTTP/1.1" 200 -
+..127.0.0.1 - - [28/Nov/2026 10:23:45] "POST /api/tickets HTTP/1.1" 201 -
+127.0.0.1 - - [28/Nov/2026 10:23:45] "POST /api/tickets HTTP/1.1" 201 -
+127.0.0.1 - - [28/Nov/2026 10:23:45] "GET /api/tickets?assignee=%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 10:23:45] "GET /api/tickets HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 10:23:45] "PATCH /api/tickets/1 HTTP/1.1" 200 -
+.127.0.0.1 - - [28/Nov/2026 10:23:45] "POST /api/tickets HTTP/1.1" 400 -
+.............................................
+----------------------------------------------------------------------
+Ran 59 tests in 8.177s
+
+OK

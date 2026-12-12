@@ -1,0 +1,249 @@
+127.0.0.1 - - [28/Nov/2026 10:23:02] "POST /api/tickets HTTP/1.1" 201 -
+F127.0.0.1 - - [28/Nov/2026 10:23:03] "POST /api/tickets HTTP/1.1" 201 -
+.127.0.0.1 - - [28/Nov/2026 10:23:03] "POST /api/tickets HTTP/1.1" 201 -
+127.0.0.1 - - [28/Nov/2026 10:23:03] "DELETE /api/tickets/1 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 10:23:03] "GET /api/tickets/1 HTTP/1.1" 404 -
+127.0.0.1 - - [28/Nov/2026 10:23:03] "PATCH /api/tickets/1 HTTP/1.1" 404 -
+127.0.0.1 - - [28/Nov/2026 10:23:03] "PATCH /api/tickets/1/status HTTP/1.1" 404 -
+127.0.0.1 - - [28/Nov/2026 10:23:03] "DELETE /api/tickets/1 HTTP/1.1" 404 -
+127.0.0.1 - - [28/Nov/2026 10:23:03] "GET /api/tickets/1/history HTTP/1.1" 404 -
+127.0.0.1 - - [28/Nov/2026 10:23:03] "GET /api/nothing HTTP/1.1" 404 -
+.127.0.0.1 - - [28/Nov/2026 10:23:04] "POST /api/tickets HTTP/1.1" 201 -
+127.0.0.1 - - [28/Nov/2026 10:23:04] "POST /api/tickets HTTP/1.1" 201 -
+127.0.0.1 - - [28/Nov/2026 10:23:04] "GET /api/tickets?priority=high HTTP/1.1" 200 -
+F127.0.0.1 - - [28/Nov/2026 10:23:04] "GET /api/health HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 10:23:04] "GET /api/meta HTTP/1.1" 200 -
+.127.0.0.1 - - [28/Nov/2026 10:23:05] "POST /api/tickets HTTP/1.1" 201 -
+127.0.0.1 - - [28/Nov/2026 10:23:05] "PATCH /api/tickets/1/status HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 10:23:05] "PATCH /api/tickets/1/status HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 10:23:05] "GET /api/tickets/1/history HTTP/1.1" 200 -
+F127.0.0.1 - - [28/Nov/2026 10:23:05] "POST /api/tickets HTTP/1.1" 400 -
+127.0.0.1 - - [28/Nov/2026 10:23:05] "POST /api/tickets HTTP/1.1" 400 -
+127.0.0.1 - - [28/Nov/2026 10:23:05] "POST /api/tickets HTTP/1.1" 400 -
+.127.0.0.1 - - [28/Nov/2026 10:23:06] "POST /api/tickets HTTP/1.1" 201 -
+127.0.0.1 - - [28/Nov/2026 10:23:06] "PATCH /api/tickets/1 HTTP/1.1" 200 -
+F127.0.0.1 - - [28/Nov/2026 10:23:06] "POST /api/tickets HTTP/1.1" 201 -
+127.0.0.1 - - [28/Nov/2026 10:23:06] "PATCH /api/tickets/1 HTTP/1.1" 400 -
+.127.0.0.1 - - [28/Nov/2026 10:23:07] "POST /api/tickets HTTP/1.1" 201 -
+127.0.0.1 - - [28/Nov/2026 10:23:07] "GET /api/tickets/1 HTTP/1.1" 200 -
+.127.0.0.1 - - [28/Nov/2026 10:23:08] "POST /api/tickets HTTP/1.1" 201 -
+127.0.0.1 - - [28/Nov/2026 10:23:08] "PATCH /api/tickets/1/status HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 10:23:08] "PATCH /api/tickets/1/status HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 10:23:08] "GET /api/report HTTP/1.1" 200 -
+F127.0.0.1 - - [28/Nov/2026 10:23:08] "POST /api/tickets HTTP/1.1" 201 -
+127.0.0.1 - - [28/Nov/2026 10:23:08] "PATCH /api/tickets/1/status HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 10:23:08] "PATCH /api/tickets/1/status HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 10:23:08] "PATCH /api/tickets/1/status HTTP/1.1" 200 -
+F....E..FF.....F..FF.FF.F.FF....F...
+======================================================================
+ERROR: test_title_100_with_padding_accepted (tests.test_service.TestCreate.test_title_100_with_padding_accepted)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/ef32866a-7917-5b30-9166-b6af2493d787/scratchpad/orig/tests/test_service.py", line 51, in test_title_100_with_padding_accepted
+    self.assertEqual(len(self.make("  " + "a" * 100 + "  ")["title"]), 100)
+                         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/claude-0/-home-claude/ef32866a-7917-5b30-9166-b6af2493d787/scratchpad/orig/tests/test_service.py", line 20, in make
+    return self.service.create_ticket({"title": title, **kw})
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/claude-0/-home-claude/ef32866a-7917-5b30-9166-b6af2493d787/scratchpad/orig/ticketdesk/service.py", line 80, in create_ticket
+    title = self._validate_title(payload.get("title"))
+  File "/tmp/claude-0/-home-claude/ef32866a-7917-5b30-9166-b6af2493d787/scratchpad/orig/ticketdesk/service.py", line 36, in _validate_title
+    raise ValidationError("Название: от 3 до 100 символов без крайних пробелов")
+ticketdesk.service.ValidationError: Название: от 3 до 100 символов без крайних пробелов
+
+======================================================================
+FAIL: test_create_blank_title_400 (tests.test_api.TestApi.test_create_blank_title_400)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/ef32866a-7917-5b30-9166-b6af2493d787/scratchpad/orig/tests/test_api.py", line 68, in test_create_blank_title_400
+    self.assertEqual(s, 400)
+    ~~~~~~~~~~~~~~~~^^^^^^^^
+AssertionError: 201 != 400
+
+======================================================================
+FAIL: test_filters_and_search_over_http (tests.test_api.TestApi.test_filters_and_search_over_http)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/ef32866a-7917-5b30-9166-b6af2493d787/scratchpad/orig/tests/test_api.py", line 109, in test_filters_and_search_over_http
+    self.assertEqual(ids("priority=high"), {a["id"]})
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Items in the first set but not the second:
+2
+
+======================================================================
+FAIL: test_history_endpoint (tests.test_api.TestApi.test_history_endpoint)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/ef32866a-7917-5b30-9166-b6af2493d787/scratchpad/orig/tests/test_api.py", line 102, in test_history_endpoint
+    self.assertEqual([(x["previous_status"], x["new_status"]) for x in h],
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                     [("in_progress", "done"), ("new", "in_progress")])
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: [('done', 'done'), ('in_progress', 'in_progress')] != [('in_progress', 'done'), ('new', 'in_progress')]
+
+First differing element 0:
+('done', 'done')
+('in_progress', 'done')
+
+- [('done', 'done'), ('in_progress', 'in_progress')]
++ [('in_progress', 'done'), ('new', 'in_progress')]
+
+======================================================================
+FAIL: test_patch_priority_persisted (tests.test_api.TestApi.test_patch_priority_persisted)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/ef32866a-7917-5b30-9166-b6af2493d787/scratchpad/orig/tests/test_api.py", line 79, in test_patch_priority_persisted
+    self.assertEqual((s, b["ticket"]["priority"]), (200, "high"))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Tuples differ: (200, 'low') != (200, 'high')
+
+First differing element 1:
+'low'
+'high'
+
+- (200, 'low')
++ (200, 'high')
+
+======================================================================
+FAIL: test_report_over_http (tests.test_api.TestApi.test_report_over_http)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/ef32866a-7917-5b30-9166-b6af2493d787/scratchpad/orig/tests/test_api.py", line 122, in test_report_over_http
+    self.assertEqual(r["by_status"]["done"], 1)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 0 != 1
+
+======================================================================
+FAIL: test_status_flow_and_done_is_final (tests.test_api.TestApi.test_status_flow_and_done_is_final)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/ef32866a-7917-5b30-9166-b6af2493d787/scratchpad/orig/tests/test_api.py", line 92, in test_status_flow_and_done_is_final
+    self.assertEqual(s, 400)
+    ~~~~~~~~~~~~~~~~^^^^^^^^
+AssertionError: 200 != 400
+
+======================================================================
+FAIL: test_title_only_spaces_rejected (tests.test_service.TestCreate.test_title_only_spaces_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/ef32866a-7917-5b30-9166-b6af2493d787/scratchpad/orig/tests/test_service.py", line 35, in test_title_only_spaces_rejected
+    with self.assertRaises(ValidationError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+AssertionError: ValidationError not raised
+
+======================================================================
+FAIL: test_title_short_after_trim_rejected (tests.test_service.TestCreate.test_title_short_after_trim_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/ef32866a-7917-5b30-9166-b6af2493d787/scratchpad/orig/tests/test_service.py", line 39, in test_title_short_after_trim_rejected
+    with self.assertRaises(ValidationError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+AssertionError: ValidationError not raised
+
+======================================================================
+FAIL: test_combined_filters (tests.test_service.TestSearchFilterReport.test_combined_filters)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/ef32866a-7917-5b30-9166-b6af2493d787/scratchpad/orig/tests/test_service.py", line 185, in test_combined_filters
+    self.assertEqual(self.ids(query="принтер", priority="high"), {self.a["id"]})
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Items in the second set but not the first:
+1
+
+======================================================================
+FAIL: test_priority_filter (tests.test_service.TestSearchFilterReport.test_priority_filter)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/ef32866a-7917-5b30-9166-b6af2493d787/scratchpad/orig/tests/test_service.py", line 170, in test_priority_filter
+    self.assertEqual(self.ids(priority="high"), {self.a["id"]})
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Items in the first set but not the second:
+2
+3
+
+======================================================================
+FAIL: test_report_counts (tests.test_service.TestSearchFilterReport.test_report_counts)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/ef32866a-7917-5b30-9166-b6af2493d787/scratchpad/orig/tests/test_service.py", line 205, in test_report_counts
+    self.assertEqual(r["by_status"], {"new": 2, "in_progress": 0, "done": 1, "cancelled": 0})
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: {'new': 2, 'in_progress': 0, 'done': 0, 'cancelled': 0} != {'new': 2, 'in_progress': 0, 'done': 1, 'cancelled': 0}
+- {'cancelled': 0, 'done': 0, 'in_progress': 0, 'new': 2}
+?                          ^
+
++ {'cancelled': 0, 'done': 1, 'in_progress': 0, 'new': 2}
+?                          ^
+
+
+======================================================================
+FAIL: test_search_in_description (tests.test_service.TestSearchFilterReport.test_search_in_description)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/ef32866a-7917-5b30-9166-b6af2493d787/scratchpad/orig/tests/test_service.py", line 181, in test_search_in_description
+    self.assertEqual(self.ids(query="кабинет"), {self.a["id"]})
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Items in the second set but not the first:
+1
+
+======================================================================
+FAIL: test_search_substring_title_case_insensitive (tests.test_service.TestSearchFilterReport.test_search_substring_title_case_insensitive)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/ef32866a-7917-5b30-9166-b6af2493d787/scratchpad/orig/tests/test_service.py", line 177, in test_search_substring_title_case_insensitive
+    self.assertIn(self.a["id"], self.ids(query="ПРИН"))
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 1 not found in set()
+
+======================================================================
+FAIL: test_done_to_in_progress_forbidden (tests.test_service.TestStatus.test_done_to_in_progress_forbidden)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/ef32866a-7917-5b30-9166-b6af2493d787/scratchpad/orig/tests/test_service.py", line 129, in test_done_to_in_progress_forbidden
+    with self.assertRaises(ValidationError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+AssertionError: ValidationError not raised
+
+======================================================================
+FAIL: test_full_transition_matrix (tests.test_service.TestStatus.test_full_transition_matrix)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/ef32866a-7917-5b30-9166-b6af2493d787/scratchpad/orig/tests/test_service.py", line 121, in test_full_transition_matrix
+    with self.assertRaises(ValidationError, msg=f"{src}->{dst}"):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValidationError not raised : done->in_progress
+
+======================================================================
+FAIL: test_history_previous_status (tests.test_service.TestStatus.test_history_previous_status)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/ef32866a-7917-5b30-9166-b6af2493d787/scratchpad/orig/tests/test_service.py", line 143, in test_history_previous_status
+    self.assertEqual([(x["previous_status"], x["new_status"]) for x in h],
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                     [("in_progress", "done"), ("new", "in_progress")])
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: [('done', 'done'), ('in_progress', 'in_progress')] != [('in_progress', 'done'), ('new', 'in_progress')]
+
+First differing element 0:
+('done', 'done')
+('in_progress', 'done')
+
+- [('done', 'done'), ('in_progress', 'in_progress')]
++ [('in_progress', 'done'), ('new', 'in_progress')]
+
+======================================================================
+FAIL: test_priority_is_saved (tests.test_service.TestUpdate.test_priority_is_saved)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/ef32866a-7917-5b30-9166-b6af2493d787/scratchpad/orig/tests/test_service.py", line 78, in test_priority_is_saved
+    self.assertEqual(self.service.update_ticket(t["id"], {"priority": p})["priority"], p)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'low' != 'high'
+- low
++ high
+
+
+----------------------------------------------------------------------
+Ran 47 tests in 6.994s
+
+FAILED (failures=17, errors=1)
